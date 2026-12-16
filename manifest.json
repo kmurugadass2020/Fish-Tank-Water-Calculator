@@ -1,0 +1,11 @@
+
+{
+    "name": "KK Fish Tank Calculator",
+    "short_name": "KK Fish Tank",
+    "description": "Fish tank water capacity calculator",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#e8f5f8",
+    "theme_color": "#087f8c",
+    "orientation": "portrait"
+}
