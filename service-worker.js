@@ -1,11 +1,12 @@
-const CACHE_NAME = "kk-fish-tank-v2";
+const CACHE_NAME = "kk-fish-tank-v3";
 
 const APP_FILES = [
     "./",
     "./index.html",
     "./style.css",
     "./script.js",
-    "./manifest.json"
+    "./manifest.json",
+    "./icon.svg"
 ];
 
 // Install service worker and cache application files
