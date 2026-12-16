@@ -1,4 +1,4 @@
-const CACHE_NAME = "kk-fish-tank-v1";
+const CACHE_NAME = "kk-fish-tank-v2";
 
 const APP_FILES = [
     "./",
